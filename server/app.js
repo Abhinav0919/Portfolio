@@ -16,6 +16,13 @@ import { notFoundHandler, errorHandler } from './middleware/errorHandler.js';
 
 const app = express();
 
+// Vercel (and most PaaS hosts) sit in front of this app as a reverse proxy
+// and set X-Forwarded-For to the real client IP. Trusting exactly one hop
+// tells Express to read that header for req.ip — without this,
+// express-rate-limit can't tell distinct visitors apart and throws a
+// validation error on every request (ERR_ERL_UNEXPECTED_X_FORWARDED_FOR).
+app.set('trust proxy', 1);
+
 // --- Security & parsing middleware ---
 app.use(helmet());
 app.use(
