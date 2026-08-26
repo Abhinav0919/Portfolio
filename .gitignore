@@ -1,5 +1,22 @@
-# Ignore environment variables file
+# Environment variables — never commit real secrets
 .env
+.env.local
+.env.*.local
+client/.env
+server/.env
 
-# Ignore node modules
+# Dependencies
 node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
