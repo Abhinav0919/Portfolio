@@ -24,6 +24,7 @@ export const educationApi = crudApi('education');
 export const certificationsApi = crudApi('certifications');
 
 export const messagesApi = {
+  send: (payload) => api.post('/messages', payload),
   list: () => api.get('/messages', { auth: true }),
   markRead: (id, read = true) => api.patch(`/messages/${id}/read`, { read }, { auth: true }),
   remove: (id) => api.delete(`/messages/${id}`, { auth: true }),

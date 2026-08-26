@@ -20,6 +20,7 @@ import PlaceIcon from '@mui/icons-material/Place';
 import SendIcon from '@mui/icons-material/Send';
 import SectionHeading from './SectionHeading.jsx';
 import { profile } from '../data/portfolioData.js';
+import { messagesApi } from '../services/resources.js';
 
 const initialForm = { name: '', email: '', subject: '', message: '' };
 
@@ -48,19 +49,14 @@ export default function Contact() {
 
     setSubmitting(true);
     try {
-      const res = await fetch('/api/messages', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
-      });
-      if (!res.ok) throw new Error('Request failed');
+      await messagesApi.send(form);
       setSnackbar({ open: true, severity: 'success', message: 'Message sent successfully.' });
       setForm(initialForm);
     } catch (err) {
       setSnackbar({
         open: true,
         severity: 'error',
-        message: 'Could not send message. Please email directly instead.',
+        message: err.message || 'Could not send message. Please email directly instead.',
       });
     } finally {
       setSubmitting(false);
