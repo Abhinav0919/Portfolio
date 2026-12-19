@@ -1,3 +1,9 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/resume/Abhinav_Pandey_Resume.pdf",
+      "destination": "/resume/Abhinav_Pandey_Resume%201.pdf"
+    },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
 }
