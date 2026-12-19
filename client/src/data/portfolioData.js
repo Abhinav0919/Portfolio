@@ -11,8 +11,8 @@ export const profile = {
   location: 'Meerut, Uttar Pradesh, India',
   email: 'abhinavpandey19september@gmail.com',
   phone: '+91-6387566251',
-  linkedin: 'https://linkedin.com/in/abhinav-pandey-19',
-  github: '', // Not provided in resume — intentionally left blank, configurable later.
+  linkedin: 'https://www.linkedin.com/in/abhinav-pandey19',
+  github: 'https://github.com/Abhinav0919',
   tagline:
     'Final-year Information Technology student passionate about software development, problem solving, Java, and full-stack web technologies.',
   objective:
