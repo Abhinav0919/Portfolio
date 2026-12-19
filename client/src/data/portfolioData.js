@@ -59,7 +59,10 @@ export const skills = [
       { name: 'CSS', level: 'Working Knowledge' },
       { name: 'Tailwind CSS', level: 'Working Knowledge' },
       { name: 'JavaScript', level: 'Working Knowledge' },
+      { name: 'React', level: 'Working Knowledge' },
       { name: 'Node.js', level: 'Working Knowledge' },
+      { name: 'Express', level: 'Working Knowledge' },
+      { name: 'MongoDB', level: 'Working Knowledge' },
     ],
   },
   {
@@ -81,6 +84,79 @@ export const skills = [
 ];
 
 export const projects = [
+  {
+    slug: 'kaunsacareer',
+    title: 'KaunsaCareer',
+    shortDescription:
+      'A career guidance and college prediction platform for Indian students.',
+    fullDescription:
+      'Built a career guidance platform for Indian students, with a JEE Main college predictor for JoSAA and UPTAC/AKTU counselling, a college finder, a degrees explorer and a community space.',
+    features: [
+      'JEE Main college predictor',
+      'College finder with MBA / PGDM options',
+      'Trending degrees explorer',
+      'Counselling plans',
+      'Student community and jobs board',
+    ],
+    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+    githubUrl: 'https://github.com/Abhinav0919/Kaunsacarrer',
+    liveUrl: '',
+    featured: true,
+  },
+  {
+    slug: 'knowreal',
+    title: 'KnowReal',
+    shortDescription:
+      'A demo web app for checking whether a video looks real or AI-generated.',
+    fullDescription:
+      'Built the interface for a video authenticity checker with file upload, a metadata check and a clear score and verdict. It currently runs in demo mode: the detection score is simulated until a real detection service is connected.',
+    features: [
+      'Drag-and-drop video upload',
+      'Video metadata check',
+      'Score and verdict screen (simulated in demo mode)',
+      'Responsive layout',
+    ],
+    technologies: ['HTML', 'CSS', 'JavaScript'],
+    githubUrl: 'https://github.com/Abhinav0919/Knowreal',
+    liveUrl: 'https://abhinav0919.github.io/Knowreal/',
+    featured: true,
+  },
+  {
+    slug: 'knowfood',
+    title: 'KnowFood',
+    shortDescription:
+      "Type a product barcode to see a food's Nutri-Score, nutrition facts and ingredients.",
+    fullDescription:
+      'Built a web app that looks up packaged food by barcode using the Open Food Facts API and shows its Nutri-Score, calories, sugar, fat, protein and ingredients.',
+    features: [
+      'Product lookup by barcode',
+      'Nutri-Score badge',
+      'Nutrition detail cards',
+      'Input checks and clear error messages',
+    ],
+    technologies: ['JavaScript', 'Axios', 'Open Food Facts API', 'HTML', 'CSS'],
+    githubUrl: 'https://github.com/Abhinav0919/knowFood',
+    liveUrl: 'https://abhinav0919.github.io/knowFood/',
+    featured: true,
+  },
+  {
+    slug: 'potterhead',
+    title: 'POTTERHEAD',
+    shortDescription:
+      'A Harry Potter explorer for books, spells and characters with live search.',
+    fullDescription:
+      'Built a web app that loads Harry Potter books, spells and characters from a public REST API, with live search in each section and a responsive layout.',
+    features: [
+      'Books, spells and characters sections',
+      'Live search',
+      'Characters color-coded by house',
+      'Loading and error messages',
+    ],
+    technologies: ['JavaScript', 'REST API', 'HTML', 'CSS'],
+    githubUrl: 'https://github.com/Abhinav0919/POTTERHEAD',
+    liveUrl: 'https://abhinav0919.github.io/POTTERHEAD/',
+    featured: false,
+  },
   {
     slug: 'school-management-system',
     title: 'School Management System',
