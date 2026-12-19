@@ -16,6 +16,7 @@ import { motion } from 'framer-motion';
 import EmailIcon from '@mui/icons-material/Email';
 import PhoneIcon from '@mui/icons-material/Phone';
 import LinkedInIcon from '@mui/icons-material/LinkedIn';
+import GitHubIcon from '@mui/icons-material/GitHub';
 import PlaceIcon from '@mui/icons-material/Place';
 import SendIcon from '@mui/icons-material/Send';
 import SectionHeading from './SectionHeading.jsx';
@@ -67,6 +68,7 @@ export default function Contact() {
     { icon: <EmailIcon fontSize="small" />, label: profile.email, href: `mailto:${profile.email}` },
     { icon: <PhoneIcon fontSize="small" />, label: profile.phone, href: `tel:${profile.phone}` },
     { icon: <LinkedInIcon fontSize="small" />, label: 'LinkedIn Profile', href: profile.linkedin },
+    { icon: <GitHubIcon fontSize="small" />, label: 'GitHub Profile', href: profile.github },
     { icon: <PlaceIcon fontSize="small" />, label: profile.location, href: null },
   ];
 
